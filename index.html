@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Sensorial</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🍷 Restaurante Sensorial</h1>
+    <p>Aplicando los principios de percepción humana al diseño de interfaces</p>
+  </header>
+
+  <main>
+    <section class="menu">
+      <h2>📋 Menú Interactivo</h2>
+      <p class="subtext">Explora el menú — Pasa el cursor sobre los botones para ver qué principio se aplica</p>
+
+      <div class="categories">
+        <div class="category" data-info="Ley de Hick: pocas opciones facilitan decisiones rápidas">
+          <h3>Entradas</h3>
+          <button class="btn pedido" data-item="Bruschetta">Pedir Bruschetta</button>
+          <button class="btn pedido" data-item="Ensalada César">Pedir Ensalada César</button>
+        </div>
+
+        <div class="category" data-info="Gestalt: agrupación visual coherente y uso del color">
+          <h3>Platos Fuertes</h3>
+          <button class="btn pedido" data-item="Lasaña">Pedir Lasaña</button>
+          <button class="btn pedido" data-item="Pollo al vino">Pedir Pollo al vino</button>
+        </div>
+
+        <div class="category" data-info="Ley de Fitts: botones grandes, centrados y fáciles de alcanzar">
+          <h3>Postres</h3>
+          <button class="btn pedido" data-item="Tiramisú">Pedir Tiramisú</button>
+          <button class="btn pedido" data-item="Cheesecake">Pedir Cheesecake</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="feedback">
+      <h2>✅ Confirmación del Pedido</h2>
+      <p id="mensaje">Aún no has hecho ningún pedido.</p>
+      <audio id="audio-confirm" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_43c1a7dc3b.mp3?filename=click-124467.mp3"></audio>
+    </section>
+
+    <section class="errores">
+      <h2>⚠️ Errores Comunes de Percepción</h2>
+      <div class="error-cards">
+        <div class="error ejemplo">
+          <h3>Texto con bajo contraste</h3>
+          <p style="color:#ccc; background:#fff;">Ejemplo: texto gris sobre blanco (difícil de leer)</p>
+        </div>
+        <div class="error ejemplo">
+          <h3>Demasiadas opciones visuales</h3>
+          <p>Menú saturado con 12 botones diferentes sin jerarquía ➜ confusión y sobrecarga cognitiva.</p>
+        </div>
+        <div class="error ejemplo">
+          <h3>Sonidos mal diferenciados</h3>
+          <p>Alertas iguales para éxito y error ➜ el usuario no percibe la diferencia de contexto.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>💡 Proyecto académico: Principios de percepción humana aplicados al diseño de interfaces.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
