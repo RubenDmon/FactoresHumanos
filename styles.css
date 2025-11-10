@@ -96,6 +96,20 @@ h1, h2, h3 {
   padding: 1.5em;
   text-align: center;
 }
+.sound-buttons {
+  margin-top: 1.5em;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.sound-buttons .btn {
+  width: auto;
+  padding: 0.7em 1.2em;
+  font-size: 1em;
+}
+
 
 .errores {
   margin-top: 3em;

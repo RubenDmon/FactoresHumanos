@@ -38,11 +38,22 @@
       </div>
     </section>
 
-    <section class="feedback">
-      <h2>✅ Confirmación del Pedido</h2>
-      <p id="mensaje">Aún no has hecho ningún pedido.</p>
-      <audio id="audio-confirm" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_43c1a7dc3b.mp3?filename=click-124467.mp3"></audio>
-    </section>
+<section class="feedback">
+  <h2>✅ Confirmación del Pedido</h2>
+  <p id="mensaje">Aún no has hecho ningún pedido.</p>
+
+  <!-- Sonidos -->
+  <audio id="sound-success" src="./sounds/success.mp3"></audio>
+  <audio id="sound-error" src="./sounds/fail.mp3"></audio>
+  <audio id="sound-neutral" src="./sounds/nothing.mp3"></audio>
+
+  <div class="sound-buttons">
+    <button id="pedidoBtn" class="btn">🎵 Simular pedido correcto</button>
+    <button id="errorBtn" class="btn">🚫 Simular error</button>
+    <button id="malBtn" class="btn">⚠️ Ejemplo de mal diseño (mismo sonido)</button>
+  </div>
+</section>
+
 
     <section class="errores">
       <h2>⚠️ Errores Comunes de Percepción</h2>
