@@ -14,7 +14,7 @@ document.querySelectorAll(".btn.pedido").forEach(btn => {
     if (!isBadMode) {
       if (item.toLowerCase() === "tiramisú") {
         // ❌ Tiramisú no se puede pedir
-        mensaje.textContent = "❌ Error al procesar el pedido (alerta diferenciada).";
+        mensaje.textContent = "❌ En este momento este producto no esta disposible.";
         mensaje.style.color = "#b00";
         sound = soundFail;
       } else {
