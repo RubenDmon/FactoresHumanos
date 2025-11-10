@@ -137,3 +137,101 @@ footer {
   padding: 1em;
   margin-top: 3em;
 }
+
+
+/*ESTILOS DE UN MAL DISEÑO*/
+
+.hidden {
+  display: none;
+}
+
+body.bad-mode {
+  background: #fff;
+  overflow-x: hidden;
+}
+
+.bad-menu .chaos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 0.5em;
+  position: relative;
+  min-height: 400px;
+}
+
+.bad-menu .btn {
+  cursor: pointer;
+  transition: none;
+  position: relative;
+}
+
+.bad-menu .btn.big {
+  font-size: 1.3em;
+  padding: 1.5em 2em;
+}
+
+.bad-menu .btn.tiny {
+  font-size: 0.55em;
+  padding: 0.3em 0.5em;
+}
+
+
+
+.bad-menu .btn:nth-child(3) {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.bad-mode header {
+  background-color: #999;
+}
+
+body.bad-mode .feedback {
+  background-color: #f9f9f9;
+  border: 2px dashed #bbb;
+}
+
+/*estilo de las tarjetas del final*/
+body.bad-mode .errores {
+  background: none;
+  margin-top: 2em;
+}
+
+body.bad-mode .error-cards {
+  display: block;
+  gap: 0;
+  justify-content: unset;
+}
+
+body.bad-mode .error {
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+  width: 100%;
+  padding: 0.3em 0;
+  border: none;
+  color: #333;
+}
+
+body.bad-mode .error h3 {
+  font-size: 1em;
+  font-weight: normal;
+  color: #000;
+  margin-bottom: 0.2em;
+}
+
+body.bad-mode .error p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #444;
+}
+
+body.bad-mode .errores h2 {
+  font-size: 1.1em;
+  font-weight: normal; 
+  text-align: left;
+  color: #111;
+  margin-bottom: 0.5em;
+}
