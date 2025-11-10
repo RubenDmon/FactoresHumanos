@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Percepción Humana en el Diseño de Interfaces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Percepción Humana en el Diseño de Interfaces</h1>
+    <nav>
+      <button onclick="mostrarSeccion('principios')">Principios Básicos</button>
+      <button onclick="mostrarSeccion('teorias')">Teorías y Leyes</button>
+      <button onclick="mostrarSeccion('errores')">Errores de Diseño</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PRINCIPIOS -->
+    <section id="principios" class="activo">
+      <h2>Principios Básicos de la Percepción Humana</h2>
+      <p>
+        La percepción es el proceso mediante el cual las personas reciben, organizan e interpretan la información proveniente de los sentidos. 
+        En el contexto del diseño de interfaces, comprender cómo funciona este proceso es esencial para presentar la información de forma clara, eficiente y accesible.
+      </p>
+      <p>
+        El sentido de la <strong>visión</strong> es el más utilizado: el color, el contraste, la forma y el movimiento guían la atención y permiten establecer jerarquías visuales.
+      </p>
+      <p>
+        El <strong>oído</strong> aporta señales útiles cuando la vista está ocupada, como alertas sonoras que transmiten urgencia, aunque su exceso puede generar fatiga.
+      </p>
+      <p>
+        El <strong>tacto</strong> cobra relevancia en dispositivos móviles y wearables, donde la retroalimentación háptica confirma acciones y facilita la interacción sin depender exclusivamente de la vista.
+      </p>
+      <p>
+        Las capacidades humanas, como la atención limitada y la memoria de trabajo reducida, junto con factores individuales y contextuales, condicionan la forma en que los usuarios perciben la información.
+        Un diseño efectivo debe minimizar la carga cognitiva, emplear señales claras y ofrecer redundancia entre sentidos.
+      </p>
+    </section>
+
+    <!-- TEORÍAS -->
+    <section id="teorias">
+      <h2>Teorías y Leyes Perceptuales Aplicadas a Interfaces</h2>
+      <p>
+        El diseño de interfaces se apoya en teorías y leyes que explican cómo los usuarios perciben e interpretan la información presentada.
+        Estas guías permiten mejorar la usabilidad y la eficiencia de la interacción.
+      </p>
+      <h3>Principios de la Gestalt</h3>
+      <p>
+        Los seres humanos tienden a organizar los elementos visuales en patrones o grupos con significado. 
+        Reglas como la <strong>proximidad</strong>, la <strong>similitud</strong> y la <strong>continuidad</strong> permiten percibir conjuntos coherentes.
+      </p>
+      <div class="gestalt-demo">
+        <div class="grupo grupo1"></div>
+        <div class="grupo grupo1"></div>
+        <div class="grupo grupo2"></div>
+        <div class="grupo grupo2"></div>
+      </div>
+      <p class="nota">Ejemplo Gestalt: agrupación por proximidad y color.</p>
+
+      <h3>Ley de Fitts</h3>
+      <p>
+        El tiempo necesario para seleccionar un objetivo depende de su tamaño y de la distancia a la que se encuentra. 
+        Por eso, los botones más grandes y cercanos al área de interacción principal se usan con mayor rapidez y precisión.
+      </p>
+      <div class="fitts-demo">
+        <button class="grande">Botón grande</button>
+        <button class="pequeño">Botón pequeño</button>
+      </div>
+
+      <h3>Ley de Hick</h3>
+      <p>
+        A mayor número de opciones, mayor tiempo de decisión. 
+        Las interfaces deben evitar la sobrecarga de menús y favorecer la jerarquización.
+      </p>
+      <div class="hick-demo">
+        <button>Opción 1</button>
+        <button>Opción 2</button>
+        <button>Opción 3</button>
+        <button>Opción 4</button>
+        <button>Opción 5</button>
+      </div>
+    </section>
+
+    <!-- ERRORES -->
+    <section id="errores">
+      <h2>Errores de Diseño por Mala Comprensión de la Percepción</h2>
+      <p>
+        Una mala interpretación de los principios perceptuales puede generar confusión, fatiga o errores de interacción.
+      </p>
+
+      <h3>1. Bajo contraste</h3>
+      <p>
+        Usar texto gris claro sobre fondo blanco reduce la legibilidad y genera cansancio visual.
+      </p>
+      <div class="error-contraste">
+        <p style="color: #ccc;">Texto con bajo contraste (difícil de leer)</p>
+        <p style="color: #222;">Texto con buen contraste (legible)</p>
+      </div>
+
+      <h3>2. Sobrecarga visual</h3>
+      <p>
+        Exceso de botones y elementos genera saturación y confusión.
+      </p>
+      <div class="error-sobrecarga">
+        <button>1</button><button>2</button><button>3</button>
+        <button>4</button><button>5</button><button>6</button>
+        <button>7</button><button>8</button><button>9</button>
+        <button>10</button>
+      </div>
+
+      <h3>3. Mal uso de sonidos</h3>
+      <p>
+        Sonidos similares o inesperados generan sobresaltos o errores de respuesta. 
+        Las alertas deben diferenciarse claramente.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto educativo - Percepción y Diseño de Interfaces © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+header {
+  background-color: #2d89ef;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav button {
+  margin: 0 5px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f1f1f1;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+nav button:hover {
+  background-color: #e0e0e0;
+}
+
+main {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  display: none;
+  animation: fadeIn 0.6s;
+}
+
+section.activo {
+  display: block;
+}
+
+h2 {
+  color: #2d89ef;
+}
+
+.gestalt-demo {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.grupo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.grupo1 {
+  background-color: #2d89ef;
+}
+
+.grupo2 {
+  background-color: #f39c12;
+}
+
+.fitts-demo {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.fitts-demo .grande {
+  font-size: 1rem;
+  padding: 15px 25px;
+}
+
+.fitts-demo .pequeño {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+}
+
+.hick-demo button {
+  margin: 3px;
+  padding: 8px 15px;
+}
+
+.error-contraste {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.error-sobrecarga {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #2d89ef;
+  color: white;
+  margin-top: 30px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
